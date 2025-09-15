@@ -1,0 +1,51 @@
+body{
+    font-size: large;
+    font-weight: bold;
+
+}
+input{
+    font-size: large;
+}
+.form{
+    display: flex;
+  justify-content: center; 
+  align-items: center; 
+}
+.parent-container {
+    background-color: antiquewhite;
+  display: grid;
+  place-items: center; 
+
+
+
+}
+
+.container{
+    background-color: lightblue;
+    width: 450px;
+    height: 600px;
+    border: 1px soild navy;
+}
+.form-group{
+    margin-bottom: 20px;
+}
+.submit{
+    background-color: green;
+    width: 222px;
+    height: 50px;
+}
+.submit:hover{
+    background-color: white;
+    width: 222px;
+    height: 50px;
+}
+.reset{
+    background-color: red;
+    width: 222px;
+    height: 50px;
+}
+.reset:hover{
+    background-color: white;
+    width: 222px;
+    height: 50px;
+}
